@@ -1,0 +1,19 @@
+Package: m6APrediction
+Type: Package
+Title: m6A site prediction from sequence and feature-based inputs
+Version: 1.0.0
+Authors@R: person("Xu", "Wenqian", email = "Wenqian.Xu23@student.xjtlu.edu.cn", role = c("aut","cre"))
+Description: Predict m6A methylation sites using a pre-trained random forest model and feature encoding functions. Includes convenience functions for single and batch prediction.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+Depends: R (>= 3.5.0)
+Imports:
+    randomForest,
+    stats
+Suggests:
+    knitr,
+    rmarkdown,
+    devtools
+URL: https://github.com/wenqian0506/m6APrediction
+BugReports: https://github.com/wenqian0506/m6APrediction/issues
